@@ -1,0 +1,1874 @@
+{
+  "rules": [
+    {
+      "id": 1,
+      "if": [
+        "cold_hands_and_feet",
+        "fatigue",
+        "pale_skin",
+        "shortness_of_breath"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 2,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "nausea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 3,
+      "if": [
+        "facial_pain",
+        "nasal_congestion",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 4,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 5,
+      "if": [
+        "cough",
+        "runny_nose",
+        "sneezing"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 6,
+      "if": [
+        "diarrhea",
+        "fever",
+        "nausea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 7,
+      "if": [
+        "diarrhea",
+        "low_fever",
+        "stomach_cramps"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 8,
+      "if": [
+        "diarrhea",
+        "low_fever",
+        "stomach_cramps",
+        "vomiting"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 9,
+      "if": [
+        "chest_tightness",
+        "fatigue",
+        "persistent_cough"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 10,
+      "if": [
+        "diarrhea",
+        "nausea",
+        "stomach_cramps",
+        "vomiting"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 11,
+      "if": [
+        "blurred_vision",
+        "eye_discharge",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 12,
+      "if": [
+        "dark_urine",
+        "dizziness",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 13,
+      "if": [
+        "body_aches",
+        "chills",
+        "cough"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 14,
+      "if": [
+        "dry_mouth",
+        "extreme_thirst",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 15,
+      "if": [
+        "chest_tightness",
+        "fatigue",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 16,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "fever",
+        "nausea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 17,
+      "if": [
+        "dark_urine",
+        "dizziness",
+        "dry_mouth",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 18,
+      "if": [
+        "congestion",
+        "sneezing",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 19,
+      "if": [
+        "facial_pain",
+        "fever",
+        "headache",
+        "nasal_congestion",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 20,
+      "if": [
+        "fatigue",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 21,
+      "if": [
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 22,
+      "if": [
+        "dizziness",
+        "heavy_sweating",
+        "muscle_cramps",
+        "nausea",
+        "rapid_pulse"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 23,
+      "if": [
+        "fever",
+        "painful_swallowing"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 24,
+      "if": [
+        "fatigue",
+        "mucus_production"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 25,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 26,
+      "if": [
+        "fatigue",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 27,
+      "if": [
+        "congestion",
+        "cough",
+        "runny_nose",
+        "sneezing",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 28,
+      "if": [
+        "facial_pain",
+        "fever",
+        "nasal_congestion"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 29,
+      "if": [
+        "facial_pain",
+        "headache",
+        "nasal_congestion",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 30,
+      "if": [
+        "fever",
+        "headache"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 31,
+      "if": [
+        "congestion",
+        "cough",
+        "runny_nose",
+        "sneezing",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 32,
+      "if": [
+        "chest_tightness",
+        "coughing_at_night",
+        "shortness_of_breath",
+        "wheezing"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 33,
+      "if": [
+        "body_aches",
+        "chills",
+        "cough",
+        "fatigue",
+        "fever",
+        "headache"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 34,
+      "if": [
+        "hunger",
+        "rapid_heartbeat"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 35,
+      "if": [
+        "nausea",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 36,
+      "if": [
+        "chills",
+        "fever"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 37,
+      "if": [
+        "cold_hands_and_feet",
+        "pale_skin",
+        "weakness"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 38,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 39,
+      "if": [
+        "severe_sore_throat",
+        "swollen_lymph_nodes"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 40,
+      "if": [
+        "facial_pain",
+        "headache"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 41,
+      "if": [
+        "chest_tightness",
+        "fatigue",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 42,
+      "if": [
+        "fever",
+        "painful_swallowing",
+        "severe_sore_throat",
+        "swollen_lymph_nodes"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 43,
+      "if": [
+        "dark_urine",
+        "dry_mouth",
+        "extreme_thirst",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 44,
+      "if": [
+        "cold_hands_and_feet",
+        "pale_skin"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 45,
+      "if": [
+        "confusion",
+        "hunger",
+        "rapid_heartbeat",
+        "sweating"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 46,
+      "if": [
+        "cough",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 47,
+      "if": [
+        "chest_tightness",
+        "fatigue",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 48,
+      "if": [
+        "dizziness",
+        "fatigue",
+        "heavy_sweating",
+        "nausea"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 49,
+      "if": [
+        "chest_tightness",
+        "coughing_at_night",
+        "shortness_of_breath",
+        "wheezing"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 50,
+      "if": [
+        "sensitivity_to_light",
+        "sensitivity_to_sound"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 51,
+      "if": [
+        "chest_tightness",
+        "shortness_of_breath",
+        "wheezing"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 52,
+      "if": [
+        "facial_pain",
+        "nasal_congestion"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 53,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "fever",
+        "nausea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 54,
+      "if": [
+        "congestion",
+        "cough",
+        "runny_nose",
+        "sneezing",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 55,
+      "if": [
+        "cough",
+        "sneezing"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 56,
+      "if": [
+        "diarrhea",
+        "nausea"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 57,
+      "if": [
+        "confusion",
+        "hunger"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 58,
+      "if": [
+        "heavy_sweating",
+        "muscle_cramps"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 59,
+      "if": [
+        "congestion",
+        "cough",
+        "runny_nose",
+        "sneezing",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 60,
+      "if": [
+        "blurred_vision",
+        "eye_discharge",
+        "itchy_eyes",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 61,
+      "if": [
+        "nausea",
+        "rapid_pulse"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 62,
+      "if": [
+        "chest_tightness",
+        "fatigue",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 63,
+      "if": [
+        "cold_hands_and_feet",
+        "fatigue",
+        "pale_skin",
+        "shortness_of_breath"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 64,
+      "if": [
+        "painful_swallowing",
+        "severe_sore_throat",
+        "swollen_lymph_nodes"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 65,
+      "if": [
+        "dark_urine",
+        "dizziness",
+        "dry_mouth",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 66,
+      "if": [
+        "low_fever",
+        "nausea",
+        "stomach_cramps",
+        "vomiting"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 67,
+      "if": [
+        "itchy_eyes",
+        "runny_nose"
+      ],
+      "then": "Allergies"
+    },
+    {
+      "id": 68,
+      "if": [
+        "chest_tightness",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 69,
+      "if": [
+        "fever",
+        "headache",
+        "nasal_congestion",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 70,
+      "if": [
+        "headache",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 71,
+      "if": [
+        "cold_hands_and_feet",
+        "fatigue",
+        "pale_skin",
+        "shortness_of_breath"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 72,
+      "if": [
+        "diarrhea",
+        "low_fever",
+        "nausea",
+        "stomach_cramps",
+        "vomiting"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 73,
+      "if": [
+        "dry_mouth",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 74,
+      "if": [
+        "abdominal_pain",
+        "nausea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 75,
+      "if": [
+        "congestion",
+        "runny_nose",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 76,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "nausea"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 77,
+      "if": [
+        "confusion",
+        "hunger"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 78,
+      "if": [
+        "nausea",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 79,
+      "if": [
+        "dark_urine",
+        "dizziness",
+        "dry_mouth",
+        "extreme_thirst",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 80,
+      "if": [
+        "chest_tightness",
+        "wheezing"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 81,
+      "if": [
+        "runny_nose",
+        "sneezing",
+        "watery_eyes"
+      ],
+      "then": "Allergies"
+    },
+    {
+      "id": 82,
+      "if": [
+        "runny_nose",
+        "sneezing"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 83,
+      "if": [
+        "painful_swallowing",
+        "severe_sore_throat",
+        "swollen_lymph_nodes"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 84,
+      "if": [
+        "dizziness",
+        "muscle_cramps",
+        "rapid_pulse"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 85,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "fever",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 86,
+      "if": [
+        "congestion",
+        "runny_nose"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 87,
+      "if": [
+        "fatigue",
+        "heavy_sweating",
+        "muscle_cramps",
+        "nausea",
+        "rapid_pulse"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 88,
+      "if": [
+        "congestion",
+        "runny_nose"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 89,
+      "if": [
+        "dark_urine",
+        "dry_mouth",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 90,
+      "if": [
+        "fever",
+        "painful_swallowing",
+        "severe_sore_throat",
+        "swollen_lymph_nodes"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 91,
+      "if": [
+        "fever",
+        "nasal_congestion",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 92,
+      "if": [
+        "hunger",
+        "sweating"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 93,
+      "if": [
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 94,
+      "if": [
+        "shortness_of_breath",
+        "wheezing"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 95,
+      "if": [
+        "chest_tightness",
+        "coughing_at_night"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 96,
+      "if": [
+        "chest_tightness",
+        "coughing_at_night",
+        "shortness_of_breath"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 97,
+      "if": [
+        "body_aches",
+        "headache"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 98,
+      "if": [
+        "cold_hands_and_feet",
+        "fatigue",
+        "pale_skin",
+        "shortness_of_breath",
+        "weakness"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 99,
+      "if": [
+        "blurred_vision",
+        "eye_discharge",
+        "itchy_eyes",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 100,
+      "if": [
+        "confusion",
+        "shakiness"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 101,
+      "if": [
+        "eye_discharge",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 102,
+      "if": [
+        "cold_hands_and_feet",
+        "pale_skin",
+        "shortness_of_breath",
+        "weakness"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 103,
+      "if": [
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 104,
+      "if": [
+        "fatigue",
+        "heavy_sweating",
+        "muscle_cramps",
+        "nausea",
+        "rapid_pulse"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 105,
+      "if": [
+        "chest_tightness",
+        "shortness_of_breath",
+        "wheezing"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 106,
+      "if": [
+        "blurred_vision",
+        "eye_discharge",
+        "itchy_eyes",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 107,
+      "if": [
+        "blurred_vision",
+        "eye_discharge",
+        "itchy_eyes",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 108,
+      "if": [
+        "dizziness",
+        "fatigue",
+        "heavy_sweating",
+        "muscle_cramps",
+        "nausea",
+        "rapid_pulse"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 109,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 110,
+      "if": [
+        "fever",
+        "painful_swallowing",
+        "severe_sore_throat",
+        "swollen_lymph_nodes"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 111,
+      "if": [
+        "painful_swallowing",
+        "severe_sore_throat"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 112,
+      "if": [
+        "diarrhea",
+        "nausea",
+        "stomach_cramps"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 113,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 114,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "nausea"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 115,
+      "if": [
+        "cold_hands_and_feet",
+        "pale_skin",
+        "shortness_of_breath",
+        "weakness"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 116,
+      "if": [
+        "cold_hands_and_feet",
+        "pale_skin"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 117,
+      "if": [
+        "dizziness",
+        "fatigue",
+        "heavy_sweating",
+        "muscle_cramps",
+        "nausea",
+        "rapid_pulse"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 118,
+      "if": [
+        "dark_urine",
+        "dizziness",
+        "dry_mouth",
+        "extreme_thirst",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 119,
+      "if": [
+        "dark_urine",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 120,
+      "if": [
+        "fatigue",
+        "mucus_production",
+        "persistent_cough"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 121,
+      "if": [
+        "congestion",
+        "runny_nose",
+        "sneezing",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 122,
+      "if": [
+        "chest_tightness",
+        "fatigue",
+        "mucus_production",
+        "persistent_cough"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 123,
+      "if": [
+        "painful_swallowing",
+        "severe_sore_throat",
+        "swollen_lymph_nodes"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 124,
+      "if": [
+        "body_aches",
+        "cough",
+        "fever",
+        "headache"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 125,
+      "if": [
+        "eye_discharge",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 126,
+      "if": [
+        "blurred_vision",
+        "eye_discharge",
+        "itchy_eyes",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 127,
+      "if": [
+        "chest_tightness",
+        "shortness_of_breath"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 128,
+      "if": [
+        "facial_pain",
+        "headache",
+        "nasal_congestion",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 129,
+      "if": [
+        "blurred_vision",
+        "eye_discharge",
+        "itchy_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 130,
+      "if": [
+        "confusion",
+        "hunger",
+        "rapid_heartbeat",
+        "shakiness",
+        "sweating"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 131,
+      "if": [
+        "hunger",
+        "shakiness",
+        "sweating"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 132,
+      "if": [
+        "nausea",
+        "stomach_cramps",
+        "vomiting"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 133,
+      "if": [
+        "itchy_eyes",
+        "sneezing"
+      ],
+      "then": "Allergies"
+    },
+    {
+      "id": 134,
+      "if": [
+        "facial_pain",
+        "headache",
+        "nasal_congestion",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 135,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 136,
+      "if": [
+        "abdominal_pain",
+        "fever",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 137,
+      "if": [
+        "fatigue",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 138,
+      "if": [
+        "abdominal_pain",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 139,
+      "if": [
+        "nausea",
+        "sensitivity_to_sound"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 140,
+      "if": [
+        "painful_swallowing",
+        "severe_sore_throat"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 141,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 142,
+      "if": [
+        "cough",
+        "headache"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 143,
+      "if": [
+        "facial_pain",
+        "fever",
+        "nasal_congestion",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 144,
+      "if": [
+        "chest_tightness",
+        "coughing_at_night",
+        "shortness_of_breath",
+        "wheezing"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 145,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 146,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 147,
+      "if": [
+        "cough",
+        "runny_nose",
+        "sneezing"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 148,
+      "if": [
+        "low_fever",
+        "nausea",
+        "stomach_cramps"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 149,
+      "if": [
+        "dark_urine",
+        "dry_mouth"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 150,
+      "if": [
+        "chest_tightness",
+        "coughing_at_night",
+        "shortness_of_breath",
+        "wheezing"
+      ],
+      "then": "Asthma Flare-up"
+    },
+    {
+      "id": 151,
+      "if": [
+        "abdominal_pain",
+        "fever",
+        "nausea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 152,
+      "if": [
+        "cough",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 153,
+      "if": [
+        "nausea",
+        "sensitivity_to_light"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 154,
+      "if": [
+        "itchy_eyes",
+        "sneezing"
+      ],
+      "then": "Allergies"
+    },
+    {
+      "id": 155,
+      "if": [
+        "hunger",
+        "sweating"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 156,
+      "if": [
+        "dark_urine",
+        "dizziness",
+        "dry_mouth"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 157,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "fever",
+        "nausea"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 158,
+      "if": [
+        "chest_tightness",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 159,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "fever",
+        "nausea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 160,
+      "if": [
+        "dizziness",
+        "fatigue",
+        "heavy_sweating",
+        "muscle_cramps",
+        "nausea",
+        "rapid_pulse"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 161,
+      "if": [
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 162,
+      "if": [
+        "chest_tightness",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 163,
+      "if": [
+        "confusion",
+        "hunger",
+        "rapid_heartbeat",
+        "shakiness",
+        "sweating"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 164,
+      "if": [
+        "cold_hands_and_feet",
+        "fatigue",
+        "pale_skin",
+        "shortness_of_breath",
+        "weakness"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 165,
+      "if": [
+        "cough",
+        "sneezing"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 166,
+      "if": [
+        "cough",
+        "runny_nose",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 167,
+      "if": [
+        "facial_pain",
+        "headache"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 168,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 169,
+      "if": [
+        "fatigue",
+        "persistent_cough"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 170,
+      "if": [
+        "cold_hands_and_feet",
+        "weakness"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 171,
+      "if": [
+        "facial_pain",
+        "headache"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 172,
+      "if": [
+        "diarrhea",
+        "low_fever",
+        "nausea",
+        "stomach_cramps",
+        "vomiting"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 173,
+      "if": [
+        "fatigue",
+        "persistent_cough"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 174,
+      "if": [
+        "fever",
+        "headache",
+        "thick_nasal_discharge"
+      ],
+      "then": "Sinusitis"
+    },
+    {
+      "id": 175,
+      "if": [
+        "chest_tightness",
+        "fatigue",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 176,
+      "if": [
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound",
+        "severe_headache"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 177,
+      "if": [
+        "chest_tightness",
+        "fatigue",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 178,
+      "if": [
+        "itchy_eyes",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 179,
+      "if": [
+        "cold_hands_and_feet",
+        "shortness_of_breath",
+        "weakness"
+      ],
+      "then": "Anemia"
+    },
+    {
+      "id": 180,
+      "if": [
+        "chest_tightness",
+        "fatigue",
+        "mucus_production",
+        "persistent_cough",
+        "shortness_of_breath"
+      ],
+      "then": "Bronchitis"
+    },
+    {
+      "id": 181,
+      "if": [
+        "body_aches",
+        "chills",
+        "cough",
+        "fatigue",
+        "fever",
+        "headache"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 182,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "fever",
+        "nausea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 183,
+      "if": [
+        "congestion",
+        "cough",
+        "runny_nose",
+        "sneezing",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 184,
+      "if": [
+        "fever",
+        "painful_swallowing",
+        "severe_sore_throat",
+        "swollen_lymph_nodes"
+      ],
+      "then": "Streptococcal Pharyngitis (Strep Throat)"
+    },
+    {
+      "id": 185,
+      "if": [
+        "abdominal_pain",
+        "diarrhea",
+        "fever",
+        "nausea",
+        "vomiting"
+      ],
+      "then": "Food Poisoning"
+    },
+    {
+      "id": 186,
+      "if": [
+        "blurred_vision",
+        "eye_discharge"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 187,
+      "if": [
+        "body_aches",
+        "chills",
+        "cough",
+        "headache"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 188,
+      "if": [
+        "sensitivity_to_light",
+        "sensitivity_to_sound"
+      ],
+      "then": "Migraine"
+    },
+    {
+      "id": 189,
+      "if": [
+        "extreme_thirst",
+        "fatigue"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 190,
+      "if": [
+        "low_fever",
+        "nausea"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 191,
+      "if": [
+        "confusion",
+        "rapid_heartbeat"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 192,
+      "if": [
+        "confusion",
+        "hunger",
+        "rapid_heartbeat"
+      ],
+      "then": "Hypoglycemia (Low Blood Sugar)"
+    },
+    {
+      "id": 193,
+      "if": [
+        "diarrhea",
+        "low_fever",
+        "nausea",
+        "stomach_cramps",
+        "vomiting"
+      ],
+      "then": "Gastroenteritis (Stomach Flu)"
+    },
+    {
+      "id": 194,
+      "if": [
+        "congestion",
+        "cough",
+        "runny_nose",
+        "sore_throat"
+      ],
+      "then": "Common Cold"
+    },
+    {
+      "id": 195,
+      "if": [
+        "dizziness",
+        "fatigue",
+        "heavy_sweating",
+        "muscle_cramps",
+        "nausea",
+        "rapid_pulse"
+      ],
+      "then": "Heat Exhaustion"
+    },
+    {
+      "id": 196,
+      "if": [
+        "dizziness",
+        "dry_mouth"
+      ],
+      "then": "Dehydration"
+    },
+    {
+      "id": 197,
+      "if": [
+        "runny_nose",
+        "sneezing",
+        "watery_eyes"
+      ],
+      "then": "Allergies"
+    },
+    {
+      "id": 198,
+      "if": [
+        "blurred_vision",
+        "eye_discharge",
+        "itchy_eyes",
+        "red_eyes"
+      ],
+      "then": "Conjunctivitis (Pink Eye)"
+    },
+    {
+      "id": 199,
+      "if": [
+        "body_aches",
+        "fever"
+      ],
+      "then": "Influenza (Flu)"
+    },
+    {
+      "id": 200,
+      "if": [
+        "cold_hands_and_feet",
+        "fatigue",
+        "shortness_of_breath",
+        "weakness"
+      ],
+      "then": "Anemia"
+    }
+  ]
+}
